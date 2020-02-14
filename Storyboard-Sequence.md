@@ -32,9 +32,14 @@
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider1.png" width="1000" height="350" />
 
+### Create a ride request. Either type in location or by geo location.
 
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider2.png" width="1000" height="350" />
 
+### Ride Process
 
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider3.png" width="1000" height="350" />
 
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider4.png" width="1000" height="350" />
 
 
