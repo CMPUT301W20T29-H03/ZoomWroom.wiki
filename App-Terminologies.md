@@ -27,11 +27,13 @@ Indicate that the request is accepted by a driver.
 ### ongoing
 Indicate that the driver has picked up the rider and is driving to the destination.
 ### finished
+Indicate that this request is finished. (The rider may or may not rate this request.)
 ### canceled
 Indicate that the rider canceled this request.
 ### declined
 [need definition]
 ### aborted
+[need definition]
 
 ## Rating
 The rider can rate the driver from 1 to 5 stars depending on how satisfied the rider feels for this riding.
