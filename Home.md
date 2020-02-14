@@ -11,3 +11,4 @@
 ## Project Part 2 Preparation
 ### App Terminology
 ### Glossary
+### [Project Backlog](https://github.com/CMPUT301W20T29-H03/ZoomWroom/projects/1)
