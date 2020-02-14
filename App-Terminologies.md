@@ -41,7 +41,7 @@ A fare suggested by the system depending on some conditions.
 A fare offered by a rider for a particular riding. The offered fare should be more than or equal to the suggested fare.
 
 ## Location
-?Google Map representation?
+Probably use **LatLng** class to represent the latitude and longitude of a location. 
 ### PickupLocation
 A location where a rider requests for a pickup.
 ### Destination
