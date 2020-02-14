@@ -41,7 +41,7 @@ A fare suggested by the system depending on some conditions.
 A fare offered by a rider for a particular riding. The offered fare should be more than or equal to the suggested fare.
 
 ## Location
-Probably use **LatLng** class to represent the latitude and longitude of a location. 
+Use **LatLng** class to represent the latitude and longitude of a location. And might need to use android.Location and android.LocationRequest.
 ### PickupLocation
 A location where a rider requests for a pickup.
 ### Destination
