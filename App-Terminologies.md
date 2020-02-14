@@ -46,8 +46,8 @@ A location where a rider requests for a pickup.
 A location where a rider wants to go.
 
 ## Status
-### Waiting
-Indicate that the request has been posted by a rider but no driver has accepted it yet.
+### Pending
+Indicate that the request has been posted and waiting for a driver to accept.
 ### Accepted
 Indicate that the request is accepted by a driver, the rider is waiting for pickup.
 ### Ongoing
