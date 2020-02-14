@@ -32,14 +32,6 @@ Allows for new driver to sign up with their chosen Username and password. Also c
 The main activity while the driver is logged in. Ride requests will appear as purple icons with the ZoomWroom logo on it. The driver's current location is also on the map as an icon with their profile picture on it. On the top are two icons, one to bring up the Driver's ride history and the other to view their profile.
 
 
-### Driver History Fragment:
-
-
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverHistory.png" width="400" height="800" />
-
-The history shows all of the completed rides associated to the driver's account. Each entry in the list has the passenger's name and picture, the destination and distance traveled, the date that the ride was completed, and the total fare the driver received.
-
-
 ### Driver Profile Fragment:
 
 
