@@ -5,6 +5,7 @@
 ### [DriveRequest](#driverequest-1)
 [Behaviour](#behaviour)  [Fare](#fare)  [Location](#location)  [Status](#status)  [Rating](#rating)
 ### [Server](#server-1)
+### [Database](#database-1) [Server Database](#server-database)  [User Local Database](#user-local-database) [User Remote Database](#user-remote-database)
 
 # User
 ### Rider
@@ -61,3 +62,13 @@ The **rider** can rate the driver for his/her service (**thumbs up** or **thumbs
 Riders will send their requests to the server and the server will manage these requests.
 The server will also respond to legal requests from users.
 
+# Database
+?Firebase?
+## Server Database
+The server database stores live data supplying for the server. (The server database does not store the past data)
+
+## User Local Database
+A user local database manages data in users' phones so that they can check their data offline.
+
+## User Remote Database
+A user remote database stores all data for a user so that users can synchronize data to the user local database. 
