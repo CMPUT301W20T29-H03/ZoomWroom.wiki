@@ -55,6 +55,8 @@ Indicate that the request is accepted by a driver, the rider is waiting for pick
 Indicate that the driver has picked up the rider and is driving to the destination.
 ### Completed
 Indicate that this request is finished. (The rider may or may not rate this request.)
+### Confirmed
+Indicate that this request is verified by the server.
 ### Canceled
 Indicate that the rider canceled this request. The rider can cancel a request being picked up.
 ### Declined
