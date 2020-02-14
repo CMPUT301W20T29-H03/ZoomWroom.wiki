@@ -34,12 +34,12 @@
 
 ### Create a ride request. Either type in location or by geo location.
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider2.png" width="1700" height="650" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider2.png" width="2700" height="650" />
 
 ### Ride Process
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider3.png" width="1400" height="600" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider3.png" width="2400" height="600" />
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider4.png" width="1400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider4.png" width="2400" height="800" />
 
 
