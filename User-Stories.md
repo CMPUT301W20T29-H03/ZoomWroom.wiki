@@ -1,3 +1,4 @@
+[User Stories on eClass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4006637)
 # Content
 1. [Requests](#1requests)
 2. [Status](#2status)
@@ -7,8 +8,6 @@
 6. [Offline Behaviour](#6offline-behaviour)
 7. [Location](#7location)
 8. [Payment](#8payment)
-
-[User Stories on eClass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4006637)
 
 # 1.Requests
 |           | Description                                                |
