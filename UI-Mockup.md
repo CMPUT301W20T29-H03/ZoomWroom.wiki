@@ -1,5 +1,10 @@
 # UI Mockup
 
+## Jump to
+
+* [Drivers](##Driver)
+
+* [Riders](##Rider)
 
 ## Driver
 
@@ -102,6 +107,8 @@ After clicking the finish ride button, the camera is opened on the driver's devi
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/heyitshenrylin-mockup-images/ui-mockup/QRReceived.png" width="400" height="800" />
 
 The QR code has been automatically recognized and a text box opens up notifying the driver how much they have received in QR Bucks.
+
+## Rider
 
 ### User Login Screen:
 
