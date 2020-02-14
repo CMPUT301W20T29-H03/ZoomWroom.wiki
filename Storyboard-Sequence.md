@@ -28,6 +28,10 @@
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/heyitshenrylin-storyboard/storyboard/DrivePassengerSB2.png" width="1000" height="350" />
 
+### Login and Edit Profile
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider1.png" width="1000" height="350" />
+
 
 
 
