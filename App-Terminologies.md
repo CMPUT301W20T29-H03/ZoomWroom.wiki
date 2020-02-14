@@ -1,8 +1,10 @@
 # Content
 ### [User](#user-1)
-[Rider](#rider-1)  [Driver](#driver-1)
+[Rider](#rider)  [Driver](#driver)
 ### [QRBucks](#qubucks-1)
 ### [DriveRequest](#driverequest-1)
+[Behaviour](#behaviour)  [Fare](#fare)  [Location](#location)  [Status](#status)  [Rating](#rating)
+### [Server](#server-1)
 
 # User
 ### Rider
@@ -11,38 +13,51 @@ A user who requests for a riding.
 A user who accepts riders' requests and provides them riding.
 
 # QRBucks
-A baloney currency used in this app. Users give each other QRBucks by scanning QR codes.
+A baloney currency used in this app. A **rider** can generate a QRBuck for his/her **driver** to scan to pay.
+(The QR code may be encrypted for security) 
 
 # DriveRequest
+
+## Behaviour
+### Post DriveRequests
+A rider can post DriveRequests.
+### Accept DriveRequests
+A driver can accept avaliable DriveRequests.
+
 ## Fare
-How much, in QRBucks, that a rider needs to pay a driver for a particular riding.
+The money a rider needs to pay a driver for a particular riding.
 ### SuggestedFare
 A fare suggested by the system depending on some conditions.
 ### OfferedFare
 A fare offered by a rider for a particular riding. The offered fare should be more than or equal to the suggested fare.
 
 ## Location
+?Google Map representation?
 ### PickupLocation
 A location where a rider requests for a pickup.
 ### Destination
 A location where a rider wants to go.
 
 ## Status
+### Waiting
+Indicate that the request has been posted by a rider but no driver has accepted it yet.
 ### Accepted
-Indicate that the request is accepted by a driver.
+Indicate that the request is accepted by a driver, the rider is waiting for pickup.
 ### Ongoing
 Indicate that the driver has picked up the rider and is driving to the destination.
-### Finished
+### Completed
 Indicate that this request is finished. (The rider may or may not rate this request.)
 ### Canceled
-Indicate that the rider canceled this request.
+Indicate that the rider canceled this request. The rider can cancel a request being picked up.
 ### Declined
 [need definition]
 ### Aborted
 [need definition]
 
 ## Rating
-The rider can rate the driver from 1 to 5 stars depending on how satisfied the rider feels for this riding.
-The driver can also rate the rider (depending on if the rider was punctual, left clean and tidy etc.)
+The **rider** can rate the driver for his/her service (**thumbs up** or **thumbs down**). 
 
-## 
+# Server
+Riders will send their requests to the server and the server will manage these requests.
+The server will also respond to legal requests from users.
+
