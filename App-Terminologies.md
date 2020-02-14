@@ -1,3 +1,7 @@
+# Content
+# [User] (#user)
+  ### [Rider](#rider)
+
 # User
 ### Rider
 A user who requests for a riding.
@@ -21,18 +25,18 @@ A location where a rider requests for a pickup.
 ### Destination
 A location where a rider wants to go.
 
-## status
-### accepted
+## Status
+### Accepted
 Indicate that the request is accepted by a driver.
-### ongoing
+### Ongoing
 Indicate that the driver has picked up the rider and is driving to the destination.
-### finished
+### Finished
 Indicate that this request is finished. (The rider may or may not rate this request.)
-### canceled
+### Canceled
 Indicate that the rider canceled this request.
-### declined
+### Declined
 [need definition]
-### aborted
+### Aborted
 [need definition]
 
 ## Rating
