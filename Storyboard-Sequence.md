@@ -30,7 +30,7 @@
 
 ### Login and Edit Profile
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider1.png" width="2200" height="300" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/storyboard/Rider1.png" width="2700" height="800" />
 
 ### Create a ride request. Either type in location or by geo location.
 
