@@ -5,7 +5,8 @@
 ### [DriveRequest](#driverequest-1)
 [Behaviour](#behaviour)  [Fare](#fare)  [Location](#location)  [Status](#status)  [Rating](#rating)
 ### [Server](#server-1)
-### [Database](#database-1) [ServerDatabase](#server-database)  [UserLocalDatabase](#user-local-database) [UserRemoteDatabase](#user-remote-database)
+### [Database](#database-1) 
+[ServerDatabase](#server-database)  [UserLocalDatabase](#user-local-database) [UserRemoteDatabase](#user-remote-database)
 
 # User
 ## Rider
