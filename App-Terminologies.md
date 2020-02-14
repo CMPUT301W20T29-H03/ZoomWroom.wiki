@@ -1,11 +1,11 @@
 # Content
 ### [User](#user-1)
-[Rider](#rider)  [Driver](#driver)
+[Rider](#rider)  [Driver](#driver)  [UserID](#userid)  [UserName](#username) [ContactInfo](#contactinfo)
 ### [QRBucks](#qubucks-1)
 ### [DriveRequest](#driverequest-1)
 [Behaviour](#behaviour)  [Fare](#fare)  [Location](#location)  [Status](#status)  [Rating](#rating)
 ### [Server](#server-1)
-### [Database](#database-1) [Server Database](#server-database)  [User Local Database](#user-local-database) [User Remote Database](#user-remote-database)
+### [Database](#database-1) [ServerDatabase](#server-database)  [UserLocalDatabase](#user-local-database) [UserRemoteDatabase](#user-remote-database)
 
 # User
 ## Rider
@@ -70,11 +70,11 @@ The server will also respond to legal requests from users.
 
 # Database
 ?Firebase?
-## Server Database
+## ServerDatabase
 The server database stores live data supplying for the server. (The server database does not store the past data)
 
-## User Local Database
+## UserLocalDatabase
 A user local database manages data in users' phones so that they can check their data offline.
 
-## User Remote Database
+## UserRemoteDatabase
 A user remote database stores all data for a user so that users can synchronize data to the user local database. 
