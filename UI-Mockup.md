@@ -106,5 +106,6 @@ The QR code has been automatically recognized and a text box opens up notifying 
 ### User Login Screen:
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserLogIn.png" width = "400" height="800" />
+
 Displays the app logo in "USER" mode. The option to switch into driver mode is at the bottom. Let's users log in 
 
