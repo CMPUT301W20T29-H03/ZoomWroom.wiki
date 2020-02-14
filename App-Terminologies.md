@@ -51,19 +51,17 @@ A location where a rider wants to go.
 ### Pending
 Indicate that the request has been posted and waiting for a driver to accept.
 ### Accepted
-Indicate that the request is accepted by a driver, the rider is waiting for pickup.
+Indicate that the request is accepted by a driver and the driver is on the way of picking up the rider.
 ### Ongoing
 Indicate that the driver has picked up the rider and is driving to the destination.
 ### Completed
 Indicate that this request is finished. (The rider may or may not rate this request.)
-### Confirmed
-Indicate that this request is verified by the server.
 ### Canceled
-Indicate that the rider canceled this request. The rider can cancel a request being picked up.
+Indicate that the rider canceled this request before any driver accepts it. 
 ### Declined
-[need definition]
+Indicate that a driver has already accepted this request but the rider wants to decline it. The rider can decline a request before being picked up.
 ### Aborted
-[need definition]
+Indicate that the rider has already started his/her riding but want to stop this riding.
 
 ## Rating
 The **rider** can rate the driver for his/her service (**thumbs up** or **thumbs down**). 
