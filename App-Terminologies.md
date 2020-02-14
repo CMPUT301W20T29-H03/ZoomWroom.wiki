@@ -56,7 +56,7 @@ Indicate that the request is accepted by a driver and the driver is on the way o
 Indicate that the driver has picked up the rider and is driving to the destination.
 ### Completed
 Indicate that this request is finished. (The rider may or may not rate this request.)
-### Canceled
+### Cancelled
 Indicate that the rider canceled this request before any driver accepts it. 
 ### Declined
 Indicate that a driver has already accepted this request but the rider wants to decline it. The rider can decline a request before being picked up.
