@@ -109,3 +109,90 @@ The QR code has been automatically recognized and a text box opens up notifying 
 
 Displays the app logo in "USER" mode. The option to switch into driver mode is at the bottom. Let's users log in 
 
+### User Home Screen:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserHome.png" width = "400" height="800" />
+
+Displays user profile in the top right corner and a create a ride button at the bottom. Clicking on the profile will lead to another screen for editing or viewing profile. Create a ride button will prompt a fragment to start a ride activity.
+
+### User Edit Profile:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserEditPage.png" width = "400" height="800" />
+
+User will have the option to edit email address, username and phone number. The checkmark at the top right corner will save all new data and the X will cancel any input.
+
+### User Geo Location:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserGeoLocation.png" width = "400" height="800" />
+
+User will tap on either "Where are you going?" or "From where?" then a location on the map in order to process the location. If pressed on a landmark (HUB Mall), the text will be replaced. Estimated fare will be calculated and displayed as a hint for user to input estimated fare or a higher fare.
+
+### User Input Location:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserInputLocation.png" width = "400" height="800" />
+
+User will input location in "Where are you going?" and "From where?". Estimated fare will be calculated and displayed as a hint for user to input estimated fare or a higher fare.
+
+### User Pending:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserPending.png" width = "400" height="800" />
+
+Status will be pending as User is waiting for a driver to accept request. User will be able to cancel the request.
+
+### User Accepted:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserDriverAccepted.png" width = "400" height="800" />
+
+Status will be accepted and Driver information will pop up. Username will appear below the name which will be clickable to display Driver contact information and rating. Rider can still cancel or confirm the request. 
+
+
+### User Waiting for Driver:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserRideAccepted.png" width = "400" height="800" />
+
+Status will be accepted and Driver information will pop up. Username will appear below the name which will be clickable to display Driver contact information and rating. Rider can still cancel or confirm the request. 
+
+### User Ride in Progress:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserInProgress.png" width = "400" height="800" />
+
+Rider will no longer be able to cancel the ride. Instead, there is a button for the rider to confirm that the request is complete.
+
+### User Ride Complete:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserComplete.png" width = "400" height="800" />
+
+Displays the app logo with a thank you message. There are three buttons: the first will generate a QR code, the second the user is able to rate the driver and the third will lead back to the main page. Rider will not be allowed to click on third button until first button is pressed.
+
+### User QR Bucks:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserQRBucks.png" width = "400" height="800" />
+
+Displays the app logo with generated QR code for Driver to scan. Complete button will bring it back to the "Complete" page. 
+
+### User QR Bucks:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserRating.png" width = "400" height="800" />
+
+Displays the Driver profile picture and name. Two buttons: thumbs up or thumbs down to rate the driver. Confirm button will bring it back to the "Complete" page.
+
+### User Driver Contact Information:
+
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/ui-mockup/UserContactDriver.png" width = "400" height="800" />
+
+Fragment will display Driver's name, username, profile picture, phone number and email address. Both phone number and email address is highlighted blue for rider to click on and call or email immediately.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
