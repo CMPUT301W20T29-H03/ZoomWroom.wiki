@@ -10,5 +10,7 @@
 
 ## Project Part 2 Preparation
 ### [App Terminology](https://github.com/CMPUT301W20T29-H03/ZoomWroom/wiki/App-Terminologies)
-### Glossary
+### [UML Diagram]
+### [UI Mockup]
+### [User Stories](https://github.com/CMPUT301W20T29-H03/ZoomWroom/wiki/User-Stories)
 ### [Project Backlog](https://github.com/CMPUT301W20T29-H03/ZoomWroom/projects/1)
