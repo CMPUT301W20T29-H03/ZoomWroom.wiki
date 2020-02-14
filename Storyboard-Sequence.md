@@ -1,8 +1,8 @@
 # Interactive Storyboard
 
-[Drivers](https://www.figma.com/proto/JkSYptcVhBXPQHrftr7vVv/DriverApp?node-id=1%3A2&scaling=scale-down)
+* ## [Drivers](https://www.figma.com/proto/JkSYptcVhBXPQHrftr7vVv/DriverApp?node-id=1%3A2&scaling=scale-down)
 
-[Riders](https://www.figma.com/proto/sBacFe0znEJByqQ13PUeHv/User-Home?node-id=0%3A1&scaling=scale-down)
+* ##  [Riders](https://www.figma.com/proto/sBacFe0znEJByqQ13PUeHv/User-Home?node-id=0%3A1&scaling=scale-down)
 
 ### Signing up as a driver
 
@@ -21,6 +21,11 @@
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/loginSB.png" width="1000" height="350" />
 
+### View Rider Profile
+
+
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/ViewRiderProfileSB.png" width="1000" height="350" />
 
 
 ### Driving riders
@@ -28,6 +33,13 @@
 
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/DrivePassengerSB.png" width="1000" height="1000" />
+
+
+### Driver Edit Profile
+
+
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/editprofileSB.png" width="1000" height="350" />
 
 
 ### Login and Edit Profile
