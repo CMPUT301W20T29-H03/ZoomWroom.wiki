@@ -25,12 +25,13 @@ A baloney currency used in this app. A **rider** can generate a QRBuck for his/h
 (The QR code may be encrypted for security) 
 
 # DriveRequest
+A DriveRequest contains the requester (the rider), the driver (might be blank), the [pickup location](#pickuplocation), the destination(#destination), the date and time that the request is created, the [SuggestFare](#suggestfare), the [OfferedFare](#offeredfare) and the [request status](#status).
 
 ## Behaviour
 ### Post DriveRequests
 A rider can post DriveRequests.
 ### Accept DriveRequests
-A driver can accept avaliable DriveRequests.
+A driver can accept available DriveRequests.
 
 ## Fare
 The money a rider needs to pay a driver for a particular riding.
