@@ -51,7 +51,9 @@ A location where a rider wants to go.
 ### Pending
 Indicate that the request has been posted and waiting for a driver to accept.
 ### Accepted
-Indicate that the request is accepted by a driver and the driver is on the way of picking up the rider.
+Indicate that the request is accepted by a driver and the driver is waiting for the rider to confirm.
+### Confirmed
+Indicate that the rider has confirmed the ride and waiting for being picked up.
 ### Ongoing
 Indicate that the driver has picked up the rider and is driving to the destination.
 ### Completed
