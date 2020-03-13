@@ -42,6 +42,10 @@
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/editprofileSB.png" width="1000" height="350" />
 
 
+### Rider Login and Sign Up
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/RiderLoginSequence.png" width="6000" height="500" />
+
 ### Login and Edit Profile
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider1.png" width="6000" height="500" />
@@ -55,5 +59,4 @@
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider3.png" width="5400" height="600" />
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider4.png" width="5400" height="800" />
-
 
