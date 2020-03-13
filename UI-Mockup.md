@@ -6,6 +6,14 @@
 
 * [Riders](#Rider)
 
+
+### Main page
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/MainPage3.png
+" width="400" height="800" />
+
+This is the main page where user can choose between rider or driver mode. There will always be a link that the user can switch back and forth if they change their mind.
+
 ## Driver
 
 ### Driver Login Activity: 
@@ -186,7 +194,6 @@ Displays the Driver profile picture and name. Two buttons: thumbs up or thumbs d
 <img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/UserContactDriver.png" width = "400" height="800" />
 
 Fragment will display Driver's name, username, profile picture, phone number and email address. Both phone number and email address is highlighted blue for rider to click on and call or email immediately.
-
 
 
 
