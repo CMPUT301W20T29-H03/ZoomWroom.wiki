@@ -46,7 +46,7 @@
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/RiderLoginSequence.png" width="6000" height="500" />
 
-### Login and Edit Profile
+### Edit Profile
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider1.png" width="6000" height="500" />
 
