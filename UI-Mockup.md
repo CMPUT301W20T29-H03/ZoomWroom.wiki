@@ -11,7 +11,7 @@
 ### Driver Login Activity: 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/Login.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverLogin3.png" width="400" height="800" />
 
 Displays app logo with "DRIVER" specified. Lets driver login using their Username and Password in text fields. Also allows to return to rider mode and allows new drivers to sign up.
 
@@ -19,7 +19,7 @@ Displays app logo with "DRIVER" specified. Lets driver login using their Usernam
 ### Driver Sign Up Activity: 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverSignup.png" width="400" height="800"  />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverSignUp3.png" width="400" height="800"  />
 
 Allows for new driver to sign up with their chosen Username and password. Also creates their profile with their name and phone number.
 
@@ -102,13 +102,19 @@ The QR code has been automatically recognized and a text box opens up notifying 
 
 ## Rider
 
-### User Login Screen:
+### Rider Login Screen:
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/UserLogIn.png" width = "400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/RiderLogin3.png" width = "400" height="800" />
 
-Displays the app logo in "USER" mode. The option to switch into driver mode is at the bottom. Let's users log in 
+Displays the app logo in "USER" mode. The option to switch into driver mode is at the bottom. Let's users log in. Users also have the choice to sign up
 
-### User Home Screen:
+### Rider SignUp Screen:
+
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/RiderSignup3.png" width = "400" height="800" />
+
+Sign up for riders. They can either fill out the input and sign up successfully to lead into the rider home screen or go back to the rider login page. 
+
+### Rider Home Screen:
 
 <img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/UserHome.png" width = "400" height="800" />
 
@@ -180,7 +186,6 @@ Displays the Driver profile picture and name. Two buttons: thumbs up or thumbs d
 <img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/UserContactDriver.png" width = "400" height="800" />
 
 Fragment will display Driver's name, username, profile picture, phone number and email address. Both phone number and email address is highlighted blue for rider to click on and call or email immediately.
-
 
 
 
