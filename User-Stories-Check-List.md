@@ -43,7 +43,7 @@
 # 4.Searching
 |           | Description                                                | State |
 |---------- | ---------------------------------------------------------- | ----- |
-|US 04.01.01|As a **driver**, I want to browse and search for open requests by geo-location.|
+|US 04.01.01|As a **driver**, I want to browse and search for open requests by geo-location.| C |
 
 # 5.Accepting
 |           | Description                                                | State |
