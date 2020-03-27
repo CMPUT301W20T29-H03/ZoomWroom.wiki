@@ -18,13 +18,13 @@
 |           | Description                                                | Status |
 |---------- | ---------------------------------------------------------- | ------ |
 |US 01.01.01|As a **rider**, I want to request rides between two locations.  | C  |
-|US 01.02.01|As a **rider**, I want to see the current request I have open.  | 
+|US 01.02.01|As a **rider**, I want to see the current request I have open.  | P  |
 |US 01.03.01|As a **rider**, I want to be notified if my request is accepted.| C  |
-|US 01.04.01|As a **rider**, I want to cancel requests.                      |
+|US 01.04.01|As a **rider**, I want to cancel requests.                      | P  |
 |US 01.05.01|As a **rider**, I want to be able to phone or email the driver who accepted a request.| C |
 |US 01.06.01|As a **rider**, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.|C|
 |US 01.07.01|As a **rider**, I want to confirm the completion of a request and enable payment.| P |
-|US 01.08.01|As a **rider**, I want to cancel a ride before the rider picks me up.|
+|US 01.08.01|As a **rider**, I want to cancel a ride before the rider picks me up.| P |
 |US 01.10.01|As a **rider**, I want to see the driver's profile and ratings. | C |
 |US 01.11.01|As a **rider**, I want to rate a driver for his/her service thumbs up or thumbs down.| C |
 
