@@ -9,10 +9,10 @@
 7. [Location](#7location)
 8. [Payment](#8payment)
 
-Status Legends:
-C -> completed
-P -> in progress (someone is currently working on it)
-H -> need help
+## Status Legends:
+* C -> completed
+* P -> in progress (someone is currently working on it)
+* H -> need help
 
 # 1.Requests
 |           | Description                                                | Status |
