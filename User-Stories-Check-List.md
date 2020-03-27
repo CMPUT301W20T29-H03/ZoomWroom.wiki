@@ -31,7 +31,8 @@
 # 2.Status
 |           | Description                                                | State |
 |---------- | ---------------------------------------------------------- | ----- |
-|US 02.01.01|As a **rider** or driver, I want to see the status of a request that I am involved in.|
+|US 02.01.01|As a **rider**, I want to see the status of a request that I am involved in.| P |
+|US 02.01.01|As a **driver**, I want to see the status of a request that I am involved in.| 
 
 # 3.User Profile
 |           | Description                                                | State |
@@ -70,5 +71,4 @@
 |---------- | ---------------------------------------------------------- | ----- |
 |US 08.01.01|As a **rider**, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.| C |
 |US 08.02.01|As a **driver**, I want to scan my rider's QR-Bucks to get paid!| C |
-
 
