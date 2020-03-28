@@ -50,8 +50,8 @@
 |           | Description                                                | State |
 |---------- | ---------------------------------------------------------- | ----- |
 |US 05.01.01|As a **driver**,  I want to accept a request I agree with and accept that offered payment upon completion.| C |
-|US 05.02.01|As a **driver**, I want to view the currently active request. |
-|US 05.03.01|As a **driver**, I want to be notified if my ride offer was accepted.|
+|US 05.02.01|As a **driver**, I want to view the currently active request. | P     |    
+|US 05.03.01|As a **driver**, I want to be notified if my ride offer was accepted.|   C    |
 
 # 6.Offline Behavior
 |           | Description                                                | State |
