@@ -7,4 +7,5 @@
 to be completed
 
 For the custom markers:
+
 http://www.benjaminkeen.com/google-maps-coloured-markers/ freely available under MIT or GPL licenses
