@@ -5,3 +5,6 @@
 * [Google Location](https://developers.google.com/android/reference/com/google/android/gms/location/package-summary)
 
 to be completed
+
+For the custom markers:
+http://www.benjaminkeen.com/google-maps-coloured-markers/ freely available under MIT or GPL licenses
