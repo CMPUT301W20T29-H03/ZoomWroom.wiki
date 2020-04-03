@@ -59,4 +59,4 @@
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider3.png" width="5400" height="600" />
 
 <img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider4.png" width="5400" height="800" />
-
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/storyboard/Rider5.png" width="5400" height="800" />
