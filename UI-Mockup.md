@@ -35,15 +35,15 @@ Allows for new driver to sign up with their chosen Username and password. Also c
 ### Driver Home Activity: 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverHome.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverHome.png" width="400" height="700" />
 
-The main activity while the driver is logged in. Ride requests will appear as purple icons with the ZoomWroom logo on it. The driver's current location is also on the map as an icon with their profile picture on it. On the top are two icons, one to bring up the Driver's ride history and the other to view their profile.
+The main activity while the driver is logged in. Ride requests will appear as purple icons. The map is centered around the driver's current location. On the top are four icons, from left to right, viewing driver profile, viewing owed QR-Bucks, viewing ride history, and the last to view the current request.
 
 
 ### Driver Profile Fragment:
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverProfile.png" width="400" height="800"/>
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverProfile.png" width="400" height="700"/>
 
 The profile shows the driver's picture, name, and contact info. Differing from the rider profile, the driver profile also shows their rating: the total number of "thumbs ups" received subtracted by the number of "thumbs downs" received. The driver is also allowed to edit their contact information in the same way as a rider.
 
@@ -51,15 +51,15 @@ The profile shows the driver's picture, name, and contact info. Differing from t
 ### Driver Request Detail Fragment:
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/RequestDetail.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/RequestDetail.png" width="400" height="700" />
 
-After clicking on a drive request icon, the details of the ride is shown at the bottom. This includes the ride requestor's profile information, such as phone number, profile picture, and name. Other details included are starting and stopping points and the estimated fare for the journey. The map will also change to reflect the rider's start and end points, starting from the car icon and ending at the flag icon. The driver's current location is also shown on this map with their profile picture icon. The driver can go back to the home map by pressing the red arrow button, and can accept the ride request by pressing the green button.
+After clicking on a drive request icon, the details of the ride is shown at the bottom. This includes the ride requestor's profile information that you can view by clicking on their name. Other details included are starting and stopping points and the estimated fare for the journey on the geo map. The map will change to reflect the rider's start and end points, starting from A and ending at B. The driver can accept the ride request by pressing the green button.
 
 
 ### Driver Pending Accept Fragment:
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverPendingAccept.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverPendingAccept.png" width="400" height="700" />
 
 The driver waits on an answer from the requestor, and must wait for the request to be accepted or denied before going back to the home map.
 
@@ -77,36 +77,29 @@ The passenger has accepted the ride request and the driver gets notified about i
 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverEnRoute.png" width="400" height="800"/>
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverEnRoute.png" width="400" height="700"/>
 
-As the driver drives to the pickup location and towards the destination, the map will update with the driver's gps location.
+Once the driver has arrived at the pickup location and picked up the rider, they can click on "complete" to complete the "En route" status.
 
 
 ### Driver Arrived Fragment:
 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverArrived.png" width="400" height="800"/>
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/DriverArrived.png" width="400" height="700"/>
 
-When the driver has gotten close enough to the destination the "En Route" button will turn into a "Finish Ride" button
+When the rider has arrived at their destination they will click on "end ride" and the ride complete fragment will appear for the driver.
 
 
 ### QR Scan Activity:
 
 
 
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/QRScan.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/QRScan.png" width="400" height="700" />
 
 After clicking the finish ride button, the camera is opened on the driver's device and will scan for a QR code
 
 
-### QR Scanned Fragment:
-
-
-
-<img src="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/QRReceived.png" width="400" height="800" />
-
-The QR code has been automatically recognized and a text box opens up notifying the driver how much they have received in QR Bucks.
 
 ## Rider
 
