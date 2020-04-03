@@ -136,7 +136,7 @@ User will have the option to edit email address, username and phone number. The 
 
 ### Rider Geo Location:
 
-<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/UserGeoLocation.png" width = "400" height="800" />
+<img src ="https://github.com/CMPUT301W20T29-H03/ZoomWroom/blob/master/doc/Images/ui-mockup/RiderCreateRide.png" width = "400" height="800" />
 
 User will tap on either "Where are you going?" or "From where?" then a location on the map in order to process the location. If pressed on a landmark (HUB Mall), the text will be replaced. Estimated fare will be calculated and displayed as a hint for user to input estimated fare or a higher fare.
 
